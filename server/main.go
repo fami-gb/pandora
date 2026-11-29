@@ -1,8 +1,8 @@
-// Command videovault serves the video library.
+// Command pandora serves the video library.
 //
-//	videovault [serve]   start the web server and processing workers
-//	videovault import    register videos under LIBRARY_DIR (idempotent)
-//	videovault verify    flag missing sources, requeue missing thumbnails/conversions (idempotent)
+//	pandora [serve]   start the web server and processing workers
+//	pandora import    register videos under LIBRARY_DIR (idempotent)
+//	pandora verify    flag missing sources, requeue missing thumbnails/conversions (idempotent)
 package main
 
 import (
@@ -17,14 +17,14 @@ import (
 	"syscall"
 	"time"
 
-	"videovault/internal/api"
-	"videovault/internal/config"
-	"videovault/internal/events"
-	"videovault/internal/jobs"
-	"videovault/internal/library"
-	"videovault/internal/paths"
-	"videovault/internal/store"
-	"videovault/webui"
+	"pandora/internal/api"
+	"pandora/internal/config"
+	"pandora/internal/events"
+	"pandora/internal/jobs"
+	"pandora/internal/library"
+	"pandora/internal/paths"
+	"pandora/internal/store"
+	"pandora/webui"
 )
 
 func main() {
@@ -56,7 +56,7 @@ func main() {
 		res, err := library.Verify(ctx, s, roots)
 		printResult(res, err)
 	default:
-		fmt.Fprintf(os.Stderr, "usage: videovault [serve|import|verify]\n")
+		fmt.Fprintf(os.Stderr, "usage: pandora [serve|import|verify]\n")
 		os.Exit(2)
 	}
 }

@@ -1,6 +1,6 @@
 {
-  "name": "VideoVault",
-  "short_name": "VideoVault",
+  "name": "Pandora",
+  "short_name": "Pandora",
   "start_url": "/all",
   "scope": "/",
   "display": "standalone",

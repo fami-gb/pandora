@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"videovault/internal/paths"
-	"videovault/internal/store"
+	"pandora/internal/paths"
+	"pandora/internal/store"
 )
 
 func setup(t *testing.T) (*store.Store, paths.Roots) {

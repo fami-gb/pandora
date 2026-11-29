@@ -13,11 +13,11 @@ RUN go mod download
 COPY server/ ./
 RUN rm -rf webui/dist && mkdir -p webui/dist
 COPY --from=web /web/dist/ ./webui/dist/
-RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/videovault .
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/pandora .
 
 FROM alpine:3
 RUN apk add --no-cache ffmpeg su-exec tzdata
-COPY --from=server /out/videovault /app/videovault
+COPY --from=server /out/pandora /app/pandora
 COPY docker/entrypoint.sh docker/vv /usr/local/bin/
 RUN chmod +x /usr/local/bin/entrypoint.sh /usr/local/bin/vv
 ENV DATA_DIR=/data LIBRARY_DIR=/library ADDR=:8080 TZ=Asia/Tokyo

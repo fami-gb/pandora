@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Pandora">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#2a1f12"/>
+      <stop offset="1" stop-color="#0e0b08"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3dc9b"/>
+      <stop offset=".55" stop-color="#c9a24a"/>
+      <stop offset="1" stop-color="#8a6a28"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Greek key (meander) tile -->
+    <pattern id="key" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 28H32M22 28V4H4V20H14V12" fill="none" stroke="#c9a24a" stroke-width="2.5" stroke-linecap="square"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+
+  <!-- borders -->
+  <g stroke="#c9a24a" stroke-width="1.5">
+    <line x1="0" y1="8" x2="1200" y2="8"/>
+    <line x1="0" y1="50" x2="1200" y2="50"/>
+    <line x1="0" y1="290" x2="1200" y2="290"/>
+    <line x1="0" y1="332" x2="1200" y2="332"/>
+  </g>
+  <rect width="1200" height="32" fill="url(#key)" transform="translate(0 14)"/>
+  <rect width="1200" height="32" fill="url(#key)" transform="translate(0 294)"/>
+
+  <!-- light escaping from the box -->
+  <g fill="url(#ray)">
+    <polygon points="592,124 608,124 690,58 640,58"/>
+    <polygon points="590,124 610,124 560,58 510,58"/>
+    <polygon points="595,124 605,124 618,58 582,58"/>
+    <polygon points="606,124 612,124 760,72 735,62"/>
+    <polygon points="588,124 594,124 465,62 440,72"/>
+  </g>
+  <g fill="#ffe9a8">
+    <circle cx="548" cy="80" r="2"/>
+    <circle cx="662" cy="70" r="2.4"/>
+    <circle cx="700" cy="96" r="1.6"/>
+    <circle cx="505" cy="98" r="1.4"/>
+    <circle cx="612" cy="64" r="1.8"/>
+  </g>
+
+  <!-- the box -->
+  <g stroke="#8a6a28" stroke-width="1.5">
+    <path d="M562 124h72l-4 -14h-64z" fill="url(#gold)" transform="rotate(-128 564 124)"/>
+    <rect x="566" y="124" width="68" height="34" fill="url(#gold)"/>
+    <line x1="566" y1="134" x2="634" y2="134"/>
+    <rect x="595" y="138" width="10" height="12" fill="#5a4318"/>
+  </g>
+
+  <!-- title -->
+  <text x="600" y="232" text-anchor="middle" fill="url(#gold)"
+        font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+        font-size="68" letter-spacing="22">PANDORA</text>
+  <text x="600" y="268" text-anchor="middle" fill="#c9a24a"
+        font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="14">ΠΑΝΔΩΡΑ</text>
+</svg>

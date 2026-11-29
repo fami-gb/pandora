@@ -8,7 +8,7 @@ import (
 	"path"
 	"strings"
 
-	"videovault/internal/store"
+	"pandora/internal/store"
 )
 
 // serveFile uses http.ServeContent, which handles Range requests for seeking.

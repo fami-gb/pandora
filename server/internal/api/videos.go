@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"strconv"
 
-	"videovault/internal/library"
-	"videovault/internal/store"
+	"pandora/internal/library"
+	"pandora/internal/store"
 )
 
 func listParams(r *http.Request) store.ListParams {

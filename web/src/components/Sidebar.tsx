@@ -185,7 +185,7 @@ export function Sidebar({ onUpload }: { onUpload: () => void }) {
     <nav className="flex h-full flex-col gap-1 overflow-y-auto p-3 no-scrollbar">
       <div className="flex items-center gap-2 px-2 pt-1 pb-3">
         <img src="/icon.svg" alt="" className="size-7" />
-        <span className="text-lg font-bold tracking-tight">VideoVault</span>
+        <span className="text-lg font-bold tracking-tight">Pandora</span>
       </div>
       <button onClick={onUpload} className="mb-3 flex items-center justify-center gap-2 rounded-xl bg-accent py-2.5 font-medium text-white shadow-lg shadow-accent/20 hover:bg-accent-strong">
         <CloudUpload size={19} /> アップロード

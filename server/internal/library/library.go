@@ -19,8 +19,8 @@ import (
 
 	"golang.org/x/text/unicode/norm"
 
-	"videovault/internal/paths"
-	"videovault/internal/store"
+	"pandora/internal/paths"
+	"pandora/internal/store"
 )
 
 var videoExts = map[string]bool{
