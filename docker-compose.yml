@@ -1,9 +1,9 @@
 # All state lives in two host directories (see .env). Copy both to migrate hosts.
 services:
-  videovault:
+  pandora:
     build: .
-    image: videovault:latest
-    container_name: videovault
+    image: pandora:latest
+    container_name: pandora
     restart: unless-stopped
     ports:
       - "${PORT:-8080}:8080"

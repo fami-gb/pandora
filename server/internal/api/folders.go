@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"videovault/internal/store"
+	"pandora/internal/store"
 )
 
 func (s *Server) listFolders(w http.ResponseWriter, r *http.Request) {

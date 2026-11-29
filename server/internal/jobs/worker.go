@@ -10,11 +10,11 @@ import (
 	"path/filepath"
 	"time"
 
-	"videovault/internal/events"
-	"videovault/internal/library"
-	"videovault/internal/media"
-	"videovault/internal/paths"
-	"videovault/internal/store"
+	"pandora/internal/events"
+	"pandora/internal/library"
+	"pandora/internal/media"
+	"pandora/internal/paths"
+	"pandora/internal/store"
 )
 
 type Worker struct {

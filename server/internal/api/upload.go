@@ -14,10 +14,10 @@ import (
 	tusd "github.com/tus/tusd/v2/pkg/handler"
 	"golang.org/x/text/unicode/norm"
 
-	"videovault/internal/events"
-	"videovault/internal/library"
-	"videovault/internal/paths"
-	"videovault/internal/store"
+	"pandora/internal/events"
+	"pandora/internal/library"
+	"pandora/internal/paths"
+	"pandora/internal/store"
 )
 
 var extRe = regexp.MustCompile(`^\.[a-z0-9]{1,5}$`)

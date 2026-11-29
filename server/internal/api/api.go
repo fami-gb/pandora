@@ -15,11 +15,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"videovault/internal/events"
-	"videovault/internal/jobs"
-	"videovault/internal/library"
-	"videovault/internal/paths"
-	"videovault/internal/store"
+	"pandora/internal/events"
+	"pandora/internal/jobs"
+	"pandora/internal/library"
+	"pandora/internal/paths"
+	"pandora/internal/store"
 )
 
 type Server struct {
@@ -116,7 +116,7 @@ const cookieName = "vv_auth"
 
 func (s *Server) token() string {
 	m := hmac.New(sha256.New, []byte(s.Password))
-	m.Write([]byte("videovault-session-v1"))
+	m.Write([]byte("pandora-session-v1"))
 	return hex.EncodeToString(m.Sum(nil))
 }
 

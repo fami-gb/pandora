@@ -23,7 +23,7 @@ function Login({ onDone }: { onDone: () => void }) {
   return (
     <form onSubmit={submit} className="mx-auto flex min-h-dvh max-w-xs flex-col justify-center gap-3 px-4">
       <img src="/icon.svg" alt="" className="mx-auto mb-2 size-14" />
-      <h1 className="text-center text-xl font-bold">VideoVault</h1>
+      <h1 className="text-center text-xl font-bold">Pandora</h1>
       <input
         type="password"
         autoFocus
